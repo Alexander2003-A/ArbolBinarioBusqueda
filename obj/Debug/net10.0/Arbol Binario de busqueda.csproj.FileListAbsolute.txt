@@ -1,0 +1,14 @@
+C:\Users\Asus\Documents\Arbol Binario de busqueda\bin\Debug\net10.0\Arbol Binario de busqueda.exe
+C:\Users\Asus\Documents\Arbol Binario de busqueda\bin\Debug\net10.0\Arbol Binario de busqueda.deps.json
+C:\Users\Asus\Documents\Arbol Binario de busqueda\bin\Debug\net10.0\Arbol Binario de busqueda.runtimeconfig.json
+C:\Users\Asus\Documents\Arbol Binario de busqueda\bin\Debug\net10.0\Arbol Binario de busqueda.dll
+C:\Users\Asus\Documents\Arbol Binario de busqueda\bin\Debug\net10.0\Arbol Binario de busqueda.pdb
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.AssemblyInfoInputs.cache
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.AssemblyInfo.cs
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.dll
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\refint\Arbol Binario de busqueda.dll
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.pdb
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\Arbol Binario de busqueda.genruntimeconfig.cache
+C:\Users\Asus\Documents\Arbol Binario de busqueda\obj\Debug\net10.0\ref\Arbol Binario de busqueda.dll
